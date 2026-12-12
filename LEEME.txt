@@ -1,20 +1,51 @@
-EL MIRADOR COFRADE — PAQUETE DE INSIGNIAS
+EL MIRADOR COFRADE – PAQUETE DE MEJORA
+=====================================
 
 CONTENIDO
-- 8 insignias PNG individuales dentro de la carpeta "insignias".
-- Las imágenes conservan el fondo morado de la lámina original.
+- index.html: estructura de la página.
+- styles.css: diseño adaptable a móviles y ordenadores.
+- app.js: lógica del juego, puntos, medallas y desbloqueos.
+- questions.js: banco inicial de 50 preguntas en 10 niveles.
+- assets/fotos/: carpeta para fotografías reales autorizadas.
 
-INSTALACIÓN
-1. Descomprime este paquete.
-2. Copia la carpeta "insignias" dentro de la carpeta principal de tu juego.
-3. En el HTML, utiliza rutas como estas:
+CÓMO PUBLICARLO EN GITHUB PAGES
+1. Descarga y descomprime el ZIP.
+2. Entra en el repositorio de GitHub que publica tu web.
+3. Haz una copia de seguridad descargando primero los archivos actuales.
+4. Sustituye index.html, styles.css, app.js y questions.js por los de esta carpeta.
+5. Sube también la carpeta assets completa.
+6. Guarda los cambios (Commit changes) y espera a que GitHub Pages actualice la web.
 
-<img src="insignias/nivel-superado.png" alt="Nivel superado">
-<img src="insignias/cofrade-de-honor.png" alt="Cofrade de honor">
-<img src="insignias/gran-cofrade-lagunero.png" alt="Gran cofrade lagunero">
+FOTOGRAFÍAS REALES
+La carpeta assets/fotos incluye los nombres previstos:
+- cristo-laguna.jpg
+- grupo-cristo.jpg
+- virgen-lagunera.jpg
 
-IMPORTANTE
-Los nombres de archivo deben escribirse exactamente igual, respetando guiones y
-extensión .png. Si tu juego está dentro de una subcarpeta, ajusta la ruta relativa.
-Este paquete contiene las imágenes; no modifica automáticamente la lógica que
-desbloquea y muestra las insignias en el juego.
+Añade ahí fotografías reales que tengas permiso para reutilizar y conserva esos nombres.
+En questions.js puedes cambiar el nombre del archivo, la pregunta y el crédito.
+No uses imágenes descargadas al azar: comprueba permiso/licencia y añade autoría y fuente.
+La versión funciona aunque todavía no hayas añadido las fotos; mostrará un aviso en su lugar.
+
+AÑADIR PREGUNTAS
+Edita questions.js. Cada nivel contiene una lista "questions".
+Cada pregunta usa:
+{
+ q: "Texto de la pregunta",
+ a: ["Opción A","Opción B","Opción C","Opción D"],
+ correct: 0,
+ why: "Explicación breve",
+ image: "nombre-foto.jpg",   // opcional
+ credit: "Autor y licencia" // opcional
+}
+"correct" empieza en 0 para la primera opción, 1 para la segunda, etc.
+
+NOTAS
+- El progreso se guarda en el navegador del jugador (localStorage).
+- No hay servidor ni base de datos; es una web estática.
+- El banco inicial es una base ampliable. Revisa las respuestas y completa las preguntas de imágenes con la corporación antes de publicar.
+- Fuentes de consulta:
+  https://hermandadeslalaguna.com/junta/historia/
+  https://turismo.aytolalaguna.es/semana-santa/
+  https://www.aytolalaguna.es/actualidad/noticias/El-Ayuntamiento-impulsa-la-comision-de-estudio-para-la-declaracion-de-la-Semana-Santa-de-La-Laguna-como-BIC/
+  https://www.cofradiasyhermandades.es/

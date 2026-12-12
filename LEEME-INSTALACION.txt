@@ -1,0 +1,22 @@
+ACTUALIZACIÓN CORREGIDA — EL MIRADOR COFRADE
+
+Este paquete corrige la integración de las galerías. El fallo anterior era que app.js buscaba elementos de galería que no existían en index.html, por lo que las fotos no podían mostrarse.
+
+ARCHIVOS INCLUIDOS
+- index.html: incluye la galería de cada pregunta, botones anterior/siguiente y contador.
+- app.js: controla las galerías y el juego.
+- questions.js: incorpora tres fotografías por pregunta y galerías por reto.
+- styles.css: estilos de las galerías y portada con fotografía.
+
+INSTALACIÓN EN GITHUB DESDE EL MÓVIL
+1. Descarga y descomprime este ZIP.
+2. Entra en tu repositorio de GitHub y abre la rama main.
+3. Reemplaza los cuatro archivos del mismo nombre en la raíz: index.html, app.js, questions.js y styles.css.
+4. Guarda/commitea los cuatro cambios en main.
+5. Espera a que GitHub Pages publique de nuevo y recarga la web.
+
+IMPORTANTE
+- Los cuatro archivos deben quedar al mismo nivel que en tu repositorio, no dentro de una subcarpeta.
+- Haz una copia de seguridad antes de reemplazarlos.
+- Las fotografías se cargan desde Wikimedia Commons y la portada desde webtenerife.com; se necesita conexión a Internet.
+- Los pies de foto identifican los archivos de Commons. Comprueba las licencias de cada imagen antes de redistribuir públicamente el juego.

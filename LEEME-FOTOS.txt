@@ -1,0 +1,18 @@
+ACTUALIZACIÓN: UNA FOTO POR PREGUNTA
+
+Este paquete conserva el juego y sus 10 niveles/50 preguntas.
+Cada pregunta tiene un único campo image que apunta a assets/fotos/pregunta-XX.jpg.
+Al avanzar a la siguiente pregunta, app.js muestra la imagen asignada a esa pregunta.
+No hay carrusel ni galería de varias fotos en la pregunta.
+
+PARA PUBLICAR:
+1. Haz una copia de seguridad de los archivos actuales.
+2. Sube y reemplaza en la raíz: index.html, app.js, questions.js y styles.css.
+3. Sube también la carpeta assets/fotos (incluido INSTRUCCIONES.txt).
+4. Guarda los cambios directamente en main.
+5. Espera a GitHub Pages y recarga el juego.
+
+PARA CAMBIAR UNA FOTO:
+Sube un JPG a assets/fotos con el nombre pregunta-01.jpg ... pregunta-50.jpg.
+El espacio queda preparado, pero no se incluyen fotografías reales para evitar usar imágenes sin permiso/licencia.
+Si aún no subes una foto, el juego mostrará el aviso de fotografía pendiente.
