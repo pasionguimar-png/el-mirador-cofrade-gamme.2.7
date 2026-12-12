@@ -1,0 +1,20 @@
+EL MIRADOR COFRADE — PAQUETE DE INSIGNIAS
+
+CONTENIDO
+- 8 insignias PNG individuales dentro de la carpeta "insignias".
+- Las imágenes conservan el fondo morado de la lámina original.
+
+INSTALACIÓN
+1. Descomprime este paquete.
+2. Copia la carpeta "insignias" dentro de la carpeta principal de tu juego.
+3. En el HTML, utiliza rutas como estas:
+
+<img src="insignias/nivel-superado.png" alt="Nivel superado">
+<img src="insignias/cofrade-de-honor.png" alt="Cofrade de honor">
+<img src="insignias/gran-cofrade-lagunero.png" alt="Gran cofrade lagunero">
+
+IMPORTANTE
+Los nombres de archivo deben escribirse exactamente igual, respetando guiones y
+extensión .png. Si tu juego está dentro de una subcarpeta, ajusta la ruta relativa.
+Este paquete contiene las imágenes; no modifica automáticamente la lógica que
+desbloquea y muestra las insignias en el juego.
